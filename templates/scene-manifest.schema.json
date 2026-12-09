@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Fintech Video Scene Manifest",
+  "type": "object",
+  "required": ["project_name", "scenes"],
+  "properties": {
+    "project_name": {
+      "type": "string"
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["scene_id", "narration", "visual_type", "image_prompt"],
+        "properties": {
+          "scene_id": {
+            "type": "integer"
+          },
+          "start_time": {
+            "type": "number"
+          },
+          "end_time": {
+            "type": "number"
+          },
+          "narration": {
+            "type": "string"
+          },
+          "visual_type": {
+            "type": "string"
+          },
+          "image_prompt": {
+            "type": "string"
+          },
+          "animation_prompt": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
