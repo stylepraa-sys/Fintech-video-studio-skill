@@ -1,0 +1,37 @@
+{
+  "character_id": "FINTECH_MAIN_01",
+  "reference_asset": "references/character-reference.jpg",
+  "style": "clean 2D semi-flat fintech editorial illustration",
+  "appearance": {
+    "character": "young Indian male illustrated character",
+    "hair": "dark navy, neatly styled",
+    "skin_tone": "warm natural tone",
+    "clothing": "light-blue professional-casual shirt",
+    "expression": "friendly, composed, professional",
+    "proportions": "natural illustrated proportions"
+  },
+  "environment": {
+    "background": "soft pale-blue and white",
+    "elements": [
+      "laptop",
+      "financial charts",
+      "rupee symbol",
+      "reports",
+      "banking interface"
+    ],
+    "palette": [
+      "white",
+      "pale blue",
+      "soft blue",
+      "subtle gray",
+      "navy"
+    ]
+  },
+  "consistency_rules": [
+    "Use the supplied reference image as primary visual reference.",
+    "Use reference-image conditioning when the provider supports it.",
+    "Do not claim exact identity consistency from text prompts alone.",
+    "Use the character only when it improves storytelling.",
+    "Preserve face, hairstyle, clothing, proportions and illustration style during animation."
+  ]
+}
